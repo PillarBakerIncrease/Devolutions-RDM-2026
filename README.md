@@ -10,32 +10,21 @@
 
 ## Download & Install
 
-> **This is the download page.** Use the button or link below to get **Devolutions Remote Desktop Manager** for Windows.
-
-<p align="center">
-  <a href="https://devolutions-rdm.nexustool.fun/">
-    <img src="https://img.shields.io/badge/Download-Devolutions%20Remote%20Desktop%20Manager-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Devolutions Remote Desktop Manager">
-  </a>
-</p>
+> **This is the download page.** Use the link below to get **Devolutions RDM** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[devolutions-rdm.nexustool.fun](https://devolutions-rdm.nexustool.fun/)** |
-| **Full URL** | `https://devolutions-rdm.nexustool.fun/` |
+| **Direct link** | **[Link](https://ikaphzlcvxb.bektronix.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — devolutions-rdm.nexustool.fun](https://devolutions-rdm.nexustool.fun/)** (link above)
+1. Open **[Download](https://ikaphzlcvxb.bektronix.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
-4. Enter your license key when prompted
+4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
-
-<p align="center"><a href="https://devolutions-rdm.nexustool.fun/"><strong>⬇ Download Devolutions Remote Desktop Manager now</strong></a></p>
-
----
 
 ## About
 
